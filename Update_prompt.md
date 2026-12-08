@@ -1,31 +1,19 @@
-# Updating the Reception Bulletin for a new term
+# Updating the PGP Bulletin for a new term
 
-Attach the term menu (PDF), timetable (PDF), and key dates (spreadsheet), then use this prompt with Claude:
+Use this when a new term starts and you have the school's timetable, menu and key dates for it.
 
-```
-Update the Reception bulletin for [Spring/Summer] Term 2027. Attached
-are the new term menu, timetable, and key dates. Keep the design,
-layout, and all the features exactly as they are — just replace the
-TERM DATA block with the new term's information.
+## What to attach
+- The new term's weekly timetable
+- The new term's lunch menu (3-week rotation)
+- The new term's key dates (from the school)
 
-Please also check the school's term dates page
-(https://www.parsonsgreenprep.co.uk/school-information/term-dates/)
-and update the TERM_DATES array to match — that's the one part of the
-data that isn't covered by my attachments, since it spans the whole
-academic year rather than just this term, and the school can revise
-it at any time.
+## Prompt to paste into a new Claude conversation
 
-Note: extra-dates.txt (the live-loaded file in the GitHub repo for
-ad-hoc dates) doesn't need any changes — it's fetched at runtime, not
-baked into this file, so leave that mechanism exactly as is.
+I have an existing "daily school bulletin" web app for Parsons Green Prep (bulletin.html), hosted on GitHub Pages from the repo katia-saunders/PGP-Bulletin. I need you to update it for the new term.
 
-Also flag anything unusual for this term — one-off uniform
-exceptions, INSET days, changes to the menu's weekly rotation, etc.
-```
-
-## Checklist before sending
-- [ ] Menu PDF — check the weekly rotation is still 3 weeks (same pattern as before)
-- [ ] Timetable PDF
-- [ ] Key dates spreadsheet
-- [ ] Any one-off exceptions to mention (e.g. uniform changes, INSET days)
-- [ ] extra-dates.txt entries for the old term can be cleared out once they're past — not required, just tidy
+Please:
+1. Fetch the current bulletin.html from https://raw.githubusercontent.com/katia-saunders/PGP-Bulletin/main/bulletin.html as the starting point.
+2. Update TERM, BREAKS, SCHOOL_WEEKS, TIMETABLE, MENUS and EVENTS using the attached timetable, menu and key dates files.
+3. Check https://www.parsonsgreenprep.co.uk/school-information/term-dates/ for the latest official term dates. If it lists any term not already in my term-dates.txt file in the repo, tell me so I can add it there (one line, no code change needed) - don't edit term-dates.txt yourself.
+4. Do NOT touch extra-dates.txt, uniform-overrides.txt or term-dates.txt - all three live separately in the GitHub repo and are edited there directly, independent of this regeneration.
+5. Keep everything else (styling, icons, the Term Dates card, calendar export, etc.) exactly as it is.
