@@ -1,0 +1,134 @@
+# Lunch Menus
+#
+# term          - which term these menus are for (must match a name in
+#                 term-dates.txt). Not shown for any other term.
+# week-1-starts - the date Week 1 of the rotation starts, as printed on the
+#                 school's menu. The bulletin counts school weeks on from
+#                 there, skipping half terms and holidays.
+# footnote      - shown under every day's menu.
+# allergens     - the allergen key shown under every day's menu.
+#
+# Then one block per day, starting with a "Week N|Day" line:
+#   Week 1|Monday
+#   snack|...
+#   soup|...
+#   vegetarian|...
+#   main|...        (also shown as the headline when the card is closed)
+#   side|...
+#   treat|...       (optional)
+# Any other label you add (e.g. dessert|...) is shown too.
+#
+# Lines starting with # are ignored.
+
+term|Autumn Term 2026
+week-1-starts|2026-09-03
+footnote|Plus fresh fruit, yoghurt, jelly, a daily smoothie and salad bar.
+allergens|GW gluten(wheat) · GO gluten(oats) · So soya · M milk · E egg · F fish · Su sulphites · Se sesame - other codes as printed on the school menu.
+
+Week 1|Monday
+snack|Banana bread (GW, So) - gluten free option; sliced pear
+soup|Sweet potato & chilli flake soup
+vegetarian|Mushroom, cheese & potato omelette (E, M)
+main|Penne, bean cassoulet (GW), cheese (M) or tomato sauce - or jacket potato, baked beans & cheese (M)
+side|Steamed broccoli & cauliflower, cumin roasted carrots, garlic & olive focaccia (GW)
+
+Week 1|Tuesday
+snack|Cranberry flapjack (GO); honeydew melon
+soup|Carrot & spinach soup
+vegetarian|Quinoa, edamame bean & vegetable stuffed peppers
+main|Garlic & lemon roasted chicken
+side|Seasoned wedges, roasted beetroot, green beans, charred sweetcorn
+
+Week 1|Wednesday
+snack|Crackers & cream cheese (GW, M) - gluten/dairy free option; sliced pineapple
+soup|Creamy corn soup with parsley
+vegetarian|Sweet & sour mushroom & tofu stir fry (So)
+main|Sweet & sour pork or chicken
+side|Noodles (GW), spring rolls (GW, So, Su), roasted bok choy, veg stir fry
+
+Week 1|Thursday
+snack|Lemon cake (GW, So, E); apple wedges
+soup|Lentil, carrot & leek soup
+vegetarian|Cauliflower steak, roasted pepper hummus
+main|Lamb korma curry, garlic naan (GW)
+side|Wholegrain rice, roasted veg, mint & coriander raita (M), mango chutney
+
+Week 1|Friday
+snack|Cucumber sticks & hummus; orange wedges
+soup|Creamy hearty vegetable soup
+vegetarian|Plant-based fish fingers (GW, So)
+main|Cod fish fingers (GW, F) or buttered fish (GW, F)
+side|Chunky oven chips, mushy peas, BBQ baked beans
+treat|Friday treat: carrot & raisin cake (GW, E) - gluten free/vegan option
+
+Week 2|Monday
+snack|Pitta sticks (GW) & roasted pepper hummus; melon
+soup|Leek & potato soup
+vegetarian|Baked spinach & feta gnocchi, butternut squash (M)
+main|Tuna pasta bake (GW, F, M) or pasta with tomato sauce (GW) - gluten free option
+side|Mediterranean roasted vegetables, grilled tomatoes, garlic bread (GW, So)
+
+Week 2|Tuesday
+snack|Cheese & tomato quesadillas (GW, M) - gluten/dairy free option; pear
+soup|Carrot & coriander soup
+vegetarian|Baked button mushroom & cannellini bean in tomato sauce
+main|Chicken & vegetable pie, wholemeal pastry (GW) / chicken & veg stew
+side|New potatoes, glazed carrots, green beans
+
+Week 2|Wednesday
+snack|Banana & cinnamon bread (GW, So); apple wedges
+soup|Courgette & pea soup
+vegetarian|Smoky tofu, black bean, avocado & pepper fajitas (So, GW)
+main|BBQ pulled beef or halal chicken with wraps (GW)
+side|Sweet potato wedges, steamed broccoli, pineapple salsa, guacamole, sour cream (M), pico de gallo
+
+Week 2|Thursday
+snack|Oat biscuits (GO); orange wedges
+soup|Roasted butternut squash soup
+vegetarian|Aubergine katsu, mild tofu curry sauce (So, E)
+main|Katsu chicken (E) or halal katsu chicken (E), mild curry sauce
+side|Pilau rice, sweetcorn, bang-bang cauliflower, mango chutney, raita (M)
+
+Week 2|Friday
+snack|Carrot sticks & cream cheese (M); pineapple
+soup|Vegetable broth
+vegetarian|Plant-based sausages, onion gravy
+main|Pork sausages, onion gravy, or chicken sausages
+side|Mashed potatoes, steamed broccoli, garden peas, baked beans
+treat|Friday treat: pineapple & coconut sponge (GW, E)
+
+Week 3|Monday
+snack|Toasted crumpets (GW); orange wedges
+soup|Carrot & coriander soup
+vegetarian|Jacket potato, baked beans & cheese (M) or vegetable bean chilli
+main|Macaroni, white bean & cheddar bake, or spinach pesto macaroni (GW, M) - gluten/dairy free option
+side|Sweet potato wedges, roasted broccoli, Mediterranean vegetables, sundried tomato & herb focaccia (GW, So)
+
+Week 3|Tuesday
+snack|Carrot cake (GW, E, So); apple
+soup|Creamy onion soup
+vegetarian|Lentil & paneer naan (GW)
+main|Chicken mince keema or halal chicken mince keema
+side|Garlic naan (GW), spiced cabbage, masala roasted carrots, raita (M), mango chutney
+
+Week 3|Wednesday
+snack|Mini tomato pizzas (GW, So, M); melon
+soup|Broccoli & potato soup
+vegetarian|Spinach, chickpea & feta pie (So, GW)
+main|Greek pork tigania with thyme & lemon, or lemon herb garlic chicken
+side|Herb couscous (GW), saag aloo, roast parsnips & carrots
+
+Week 3|Thursday
+snack|Cucumber sticks & hummus; pineapple
+soup|Spicy tomato soup
+vegetarian|Mixed bean & vegetable tagine
+main|Tomato chicken stew, or halal chicken & vegetable stew
+side|Patatas bravas, herb courgettes, green beans with red peppers, wholemeal rice
+
+Week 3|Friday
+snack|Pesto & cheese rolls (M, GW); pear
+soup|Quinoa & spring vegetable soup
+vegetarian|Plant-based burger in a floured bun
+main|Fresh butcher's beef burger or chicken burger, floured bun
+side|Floured bun (GW, MC, Se) / gluten free bun, chunky oven chips, garden peas, baked beans
+treat|Friday treat: marble cake (GW, E, So)

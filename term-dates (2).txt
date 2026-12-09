@@ -1,0 +1,29 @@
+# Term Dates
+#
+# One line per term, in this format:
+#   Term Name|Start|End|Half-term start|Half-term end|Note
+#
+# Dates are YYYY-MM-DD. Half-term start/end can be left blank if a term has
+# no half-term break, e.g.:
+#   Term Name|2028-09-01|2028-12-15|||
+#
+# Note is optional - leave it off entirely, or use it for things like
+# "Half day finish". It shows on the Term Dates card and on the end-of-term
+# entry in "What's coming up".
+#
+# Each term's start, half term and end appear in "What's coming up" and the
+# calendar export automatically - no need to add them to key-dates.txt.
+#
+# Lines starting with # (like these) are ignored.
+#
+# Source: https://www.parsonsgreenprep.co.uk/school-information/term-dates/
+# (the school says dates are confirmed at the end of each term for the next
+# one, and may occasionally change - worth a check against this page each
+# time you add a new row here)
+#
+Autumn Term 2026|2026-09-03|2026-12-10|2026-10-19|2026-10-30|Early finish 12:00
+Spring Term 2027|2027-01-05|2027-03-25|2027-02-15|2027-02-19|
+Summer Term 2027|2027-04-20|2027-07-07|2027-05-31|2027-06-04|
+Autumn Term 2027|2027-09-08|2027-12-16|2027-10-18|2027-10-29|Half day finish
+Spring Term 2028|2028-01-06|2028-03-24|2028-02-14|2028-02-18|Half day finish
+Summer Term 2028|2028-04-19|2028-07-06|2028-05-29|2028-06-02|Half day finish
