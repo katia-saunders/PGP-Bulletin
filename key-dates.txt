@@ -14,25 +14,26 @@
 #
 # Lines starting with # are ignored.
 
-2026-09-03|15:00-16:15|Second-Hand Uniform Sale|Parents invited
-2026-09-04|15:00-15:30|Meet the Teacher|Parents invited
-2026-09-04|15:30-16:00|Online Safety Worship with Mr Lee|Parents invited - optional
-2026-09-07||Clubs commence
-2026-09-07||Bring 'All about me' box
-2026-09-10|17:30|Assessment, Reporting & Curriculum Presentation|Parents invited - optional
-2026-09-10|18:00|Parents' Drinks|Optional
-2026-09-16|17:00|Reception Phonics Workshop|Parents invited
-2026-09-23|09:00|Individual, Sibling & Class Photos|Winter uniform required
-2026-09-25||Bring "passport"
-2026-09-30|09:30-12:30|Nasal Flu Immunisation|Optional
-2026-10-05|08:45-10:00|Reception Parents' Learning Morning|Parents invited
-2026-10-09|09:00-09:30|Harvest Festival Assembly|Parents invited - optional
-2026-11-06|09:00-09:30|Flute & Piano Assembly|Parents invited - optional
-2026-11-10|09:00-12:00|Eye & Hearing Tests|Optional
-2026-11-17 to 2026-11-18|15:30-19:30|Parents' Meetings
-2026-11-26|09:00|Reception Nativity Dress Rehearsal
-2026-11-27|09:00|Reception Nativity Performance|Parents invited
-2026-12-03|09:10-14:45|Reception Trip - Postal Museum
-2026-12-07|14:00|Festive Music Concert - St Dionis Church|Parents invited - optional; collection from church after
-2026-12-08||Christmas Lunch & Movie
 2026-12-09||Silver anniversary - wear something silver
+2027-01-04||INSET day - no school for pupils
+2027-01-05||Sibling, After School & Wraparound Clubs commence
+2027-01-08|15:00|FOPGP Second-hand Uniform Sale
+2027-01-14|10:00|Maths Quiz Heat
+2027-01-21|13:45-14:45|Earhart Charity Event
+2027-01-25|08:45-10:00|Reception Parent Learning Morning|Parents invited
+2027-01-29|13:30-17:00|FOPGP School Disco
+2027-02-03||Choir - Young Voices at the O2
+2027-02-08 to 2027-02-12||Children's Mental Health Week
+2027-02-25||Shackleton Charity House Event
+2027-03-05|09:00-12:00|Reception Trip - Polka Theatre 'Quirky Stories'
+2027-03-09|09:00-10:00|Pre-Prep Play Dress Rehearsal
+2027-03-10|09:00-10:00|Pre-Prep Play|Parents invited
+2027-03-11|10:00|Science Quiz Heat
+2027-03-12|19:30-22:30|FOPGP Quiz Night|Parents invited
+2027-03-15 to 2027-03-19||Science Week
+2027-03-15 to 2027-03-19||Neurodiversity Celebration Week
+2027-03-16 to 2027-03-17|15:30-19:30|Parents' Meetings|Parents expected to attend
+2027-03-19|08:45-10:30|Parent Representatives' Meeting
+2027-03-25||Reports published to parents
+2027-03-25||Easter Egg Hunt
+2027-03-25|14:00|Easter Bonnet Parade|Parents invited

@@ -42,10 +42,14 @@ Please give me:
    term ends (they come from term-dates.txt automatically). Before giving me
    the file, list anything ambiguous (e.g. "Pre-Prep" events, competitions
    or clubs with no year group) and ask me whether to include it.
-3. Check https://www.parsonsgreenprep.co.uk/school-information/term-dates/
-   and tell me if any terms there are missing from term-dates.txt or differ
-   from it - give me the lines to add or change. If the calendar shows an
-   early finish on the last day, suggest it as that term's note.
+3. Compare the term dates in three places: the attached calendar, the
+   school's website (https://www.parsonsgreenprep.co.uk/school-information/term-dates/)
+   and term-dates.txt. Tell me about any difference between them, even
+   small ones, and say which source each date came from. Give me the lines
+   to add for any term missing from term-dates.txt. If the calendar or
+   website gives extra detail about a term date (e.g. a 12:00 or half-day
+   finish, a finish time on the last day), add it as that term's note and
+   give me the updated term-dates.txt.
 
 The timetable stays the same every term, so leave timetable.txt alone.
 
