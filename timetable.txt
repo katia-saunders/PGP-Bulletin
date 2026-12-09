@@ -1,0 +1,89 @@
+# Timetable
+#
+# The same timetable is used every term. If it ever changes partway through
+# the year, you can tie it to particular terms by adding a line like this
+# (names must match term-dates.txt):
+#   term|Spring Term 2027, Summer Term 2027
+#
+# One block per day. The day line says what uniform to wear:
+#   Monday|Standard uniform
+# followed by one line per lesson:
+#   Start|End|Lesson|Tag
+# Tag is optional (e.g. PE) and shows as a small label next to the lesson.
+#
+# Lines starting with # are ignored.
+
+Monday|Standard uniform
+08:30|09:00|Form Time
+09:00|09:30|Topic
+09:30|10:00|Singing
+10:00|10:30|Jobs
+10:30|11:00|Jobs
+11:00|11:30|Jobs
+11:30|12:00|Jobs
+12:00|12:30|Lunch
+12:30|13:00|Break / Play
+13:00|13:30|Maths
+13:30|14:00|French
+14:00|14:30|Jobs
+14:30|15:00|Storytime
+
+Tuesday|Standard uniform
+08:30|09:00|Form Time
+09:00|09:30|Phonics
+09:30|10:00|Jobs
+10:00|10:30|Jobs
+10:30|11:00|Jobs
+11:00|11:30|Jobs
+11:30|12:00|Comprehension
+12:00|12:30|Lunch
+12:30|13:00|Break / Play
+13:00|13:30|Maths
+13:30|14:00|Jobs
+14:00|14:30|Jobs
+14:30|15:00|Storytime
+
+Wednesday|PE kit
+08:30|09:00|Form Time
+09:00|09:30|Outdoor PE|PE
+09:30|10:00|Outdoor PE|PE
+10:00|10:30|Phonics
+10:30|11:00|Jobs
+11:00|11:30|Jobs
+11:30|12:00|Jobs
+12:00|12:30|Lunch
+12:30|13:00|Break / Play
+13:00|13:30|Understanding the World
+13:30|14:00|Jobs
+14:00|14:30|Jobs
+14:30|15:00|Storytime
+
+Thursday|PE kit
+08:30|09:00|Form Time
+09:00|09:30|Phonics
+09:30|10:00|Jobs
+10:00|10:30|Indoor PE|PE
+10:30|11:00|Indoor PE|PE
+11:00|11:30|Jobs
+11:30|12:00|PSHCE
+12:00|12:30|Lunch
+12:30|13:00|Break / Play
+13:00|13:30|Maths
+13:30|14:00|Jobs
+14:00|14:30|Jobs
+14:30|15:00|Storytime
+
+Friday|Standard uniform
+08:30|09:00|Form Time
+09:00|09:30|Awards Assembly
+09:30|10:00|Phonics
+10:00|10:30|Jobs
+10:30|11:00|Performing Arts
+11:00|11:30|Jobs
+11:30|12:00|Mindfulness
+12:00|12:30|Lunch
+12:30|13:00|Break / Play
+13:00|13:30|Maths
+13:30|14:00|Jobs
+14:00|14:30|Jobs
+14:30|15:00|Buddy Read
